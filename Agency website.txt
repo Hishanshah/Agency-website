@@ -1,0 +1,4757 @@
+Project Overview
+
+
+
+Create an award-winning enterprise website for ScalexCreator, a premium Digital Marketing, Branding, Web Development, AI Automation, and Creative Agency.
+
+
+
+The website should feel like a combination of:
+
+
+
+Apple
+
+
+
+Stripe
+
+
+
+Framer
+
+
+
+Linear
+
+
+
+Figma
+
+
+
+Vercel
+
+
+
+Awwwards Winner Websites
+
+
+
+
+
+The goal is to create a website that looks like a ₹100+ crore global digital agency.
+
+
+
+Never make it look like a template.
+
+
+
+Every section must feel handcrafted.
+
+
+
+
+
+---
+
+
+
+Brand Identity
+
+
+
+Agency Name
+
+
+
+ScalexCreator
+
+
+
+Tagline
+
+
+
+We Don't Just Build Websites. We Build Digital Empires.
+
+
+
+
+
+---
+
+
+
+Contact Details
+
+
+
+Phone
+
+
+
++91 7060054709
+
+
+
+WhatsApp
+
+
+
++91 7060054709
+
+
+
+Email
+
+
+
+scalexcreator@gmail.com
+
+
+
+Instagram
+
+
+
+@scalexcreator.in
+
+
+
+Location
+
+
+
+Agra, Uttar Pradesh, 282001, India
+
+
+
+Embed Google Maps.
+
+
+
+
+
+---
+
+
+
+Theme
+
+
+
+Background
+
+
+
+Pure Black (#050505)
+
+
+
+Accent Colors
+
+
+
+Electric Blue
+
+
+
+Neon Purple
+
+
+
+White
+
+
+
+Glassmorphism
+
+
+
+Aurora Gradients
+
+
+
+Luxury Glow
+
+
+
+Premium Shadows
+
+
+
+Animated Noise Texture
+
+
+
+Blurred Glass Cards
+
+
+
+
+
+---
+
+
+
+Typography
+
+
+
+Use modern premium fonts.
+
+
+
+Suggested
+
+
+
+Space Grotesk
+
+
+
+Satoshi
+
+
+
+General Sans
+
+
+
+Inter
+
+
+
+Large bold headings.
+
+
+
+Very clean spacing.
+
+
+
+No clutter.
+
+
+
+
+
+---
+
+
+
+Tech Stack
+
+
+
+Next.js
+
+
+
+React
+
+
+
+TailwindCSS
+
+
+
+GSAP
+
+
+
+Framer Motion
+
+
+
+Three.js
+
+
+
+Lenis Smooth Scroll
+
+
+
+Shadcn UI
+
+
+
+React Icons
+
+
+
+Lucide Icons
+
+
+
+TypeScript
+
+
+
+SEO Optimized
+
+
+
+Lazy Loading
+
+
+
+Performance Optimized
+
+
+
+
+
+---
+
+
+
+Animations
+
+
+
+Everything should animate beautifully.
+
+
+
+Examples
+
+
+
+Text Reveal
+
+
+
+Fade
+
+
+
+Parallax
+
+
+
+Mouse Glow
+
+
+
+Card Hover
+
+
+
+Magnetic Buttons
+
+
+
+Cursor Trails
+
+
+
+Aurora Background
+
+
+
+Floating 3D Shapes
+
+
+
+Animated Lines
+
+
+
+Page Transitions
+
+
+
+Glass Reflection
+
+
+
+Interactive Lights
+
+
+
+
+
+---
+
+
+
+Navigation
+
+
+
+Sticky Navbar
+
+
+
+Transparent initially.
+
+
+
+Turns into glass while scrolling.
+
+
+
+Menu
+
+
+
+Home
+
+
+
+Services
+
+
+
+Portfolio
+
+
+
+Pricing
+
+
+
+About
+
+
+
+Blog
+
+
+
+Careers
+
+
+
+Contact
+
+
+
+CTA Button
+
+
+
+Book Free Consultation
+
+
+
+
+
+---
+
+
+
+Hero Section
+
+
+
+Large cinematic hero.
+
+
+
+Headline
+
+
+
+"We Create Digital Experiences That Grow Businesses."
+
+
+
+Subheadline
+
+
+
+Premium websites, branding, marketing, AI automation and growth strategies built for ambitious businesses.
+
+
+
+Buttons
+
+
+
+Get Free Consultation
+
+
+
+View Portfolio
+
+
+
+Call Now
+
+
+
+WhatsApp Now
+
+
+
+Background
+
+
+
+3D floating spheres
+
+
+
+Particles
+
+
+
+Aurora animation
+
+
+
+Mouse responsive lighting
+
+
+
+Animated grid
+
+
+
+Gradient glow
+
+
+
+Luxury glass panels
+
+
+
+
+
+---
+
+
+
+Trust Section
+
+
+
+Show client trust badges.
+
+
+
+Premium cards.
+
+
+
+Display
+
+
+
+500+
+
+
+
+Projects
+
+
+
+250+
+
+
+
+Clients
+
+
+
+98%
+
+
+
+Satisfaction
+
+
+
+10+
+
+
+
+Industries
+
+
+
+Animated Counter.
+
+
+
+
+
+---
+
+
+
+Why Choose ScalexCreator
+
+
+
+Interactive premium cards.
+
+
+
+Services
+
+
+
+Website Development
+
+
+
+Digital Marketing
+
+
+
+SEO
+
+
+
+Branding
+
+
+
+Google Ads
+
+
+
+Meta Ads
+
+
+
+Social Media
+
+
+
+Video Editing
+
+
+
+Motion Graphics
+
+
+
+3D Animation
+
+
+
+AI Automation
+
+
+
+CRM Solutions
+
+
+
+Lead Generation
+
+
+
+Influencer Marketing
+
+
+
+Each card opens an animated modal with details.
+
+
+
+
+
+---
+
+
+
+Featured Services
+
+
+
+Website Development
+
+
+
+Business Websites
+
+
+
+Corporate Websites
+
+
+
+Enterprise Websites
+
+
+
+Luxury Websites
+
+
+
+Landing Pages
+
+
+
+Portfolio Websites
+
+
+
+Restaurant Websites
+
+
+
+Gym Websites
+
+
+
+Dental Websites
+
+
+
+Salon Websites
+
+
+
+Travel Websites
+
+
+
+Real Estate Websites
+
+
+
+E-commerce Websites
+
+
+
+Custom Dashboards
+
+
+
+Maintenance
+
+
+
+Hosting
+
+
+
+Domain Setup
+
+
+
+Performance Optimization
+
+
+
+
+
+---
+
+
+
+Digital Marketing
+
+
+
+Google Ads
+
+
+
+Meta Ads
+
+
+
+SEO
+
+
+
+Local SEO
+
+
+
+Email Marketing
+
+
+
+WhatsApp Marketing
+
+
+
+SMS Marketing
+
+
+
+Marketing Automation
+
+
+
+Analytics
+
+
+
+Campaign Optimization
+
+
+
+
+
+---
+
+
+
+Branding
+
+
+
+Logo Design
+
+
+
+Identity Design
+
+
+
+Packaging
+
+
+
+Business Cards
+
+
+
+Company Profile
+
+
+
+Brand Guidelines
+
+
+
+Pitch Deck
+
+
+
+Presentation Design
+
+
+
+
+
+---
+
+
+
+Creative
+
+
+
+Video Editing
+
+
+
+Reels Editing
+
+
+
+Motion Graphics
+
+
+
+Product Videos
+
+
+
+Explainer Videos
+
+
+
+2D Animation
+
+
+
+3D Animation
+
+
+
+Product Rendering
+
+
+
+
+
+---
+
+
+
+Social Media
+
+
+
+Instagram Management
+
+
+
+Facebook Management
+
+
+
+LinkedIn Management
+
+
+
+Content Calendar
+
+
+
+Community Management
+
+
+
+Creator Partnerships
+
+
+
+Influencer Campaigns
+
+
+
+
+
+---
+
+
+
+AI
+
+
+
+AI Chatbots
+
+
+
+CRM Automation
+
+
+
+Lead Generation
+
+
+
+Sales Funnels
+
+
+
+Workflow Automation
+
+
+
+AI Customer Support
+
+
+
+AI Appointment Booking
+
+
+
+
+
+
+
+Portfolio Section
+
+
+
+Create an Awwwards-level portfolio that immediately builds trust and showcases real client work.
+
+
+
+The portfolio should use:
+
+
+
+3D Glass Cards
+
+
+
+GSAP Scroll Reveal
+
+
+
+Framer Motion
+
+
+
+Magnetic Hover
+
+
+
+Smooth Image Zoom
+
+
+
+Mouse Tilt Effect
+
+
+
+Floating Shadows
+
+
+
+Premium Border Glow
+
+
+
+Animated Background Gradient
+
+
+
+
+
+Every portfolio card should have:
+
+
+
+Cover Image
+
+
+
+Industry
+
+
+
+Category
+
+
+
+Technologies Used
+
+
+
+Live Preview
+
+
+
+View Case Study
+
+
+
+Request Similar Website
+
+
+
+Client Results
+
+
+
+Completion Time
+
+
+
+
+
+
+
+---
+
+
+
+Portfolio Filters
+
+
+
+Show animated filter tabs.
+
+
+
+All
+
+
+
+Business Websites
+
+
+
+Gym
+
+
+
+Healthcare
+
+
+
+Beauty
+
+
+
+Travel
+
+
+
+Events
+
+
+
+Landing Pages
+
+
+
+Premium Websites
+
+
+
+
+
+Switch categories with beautiful animations.
+
+
+
+
+
+---
+
+
+
+Featured Project 1
+
+
+
+NS Fitness Gym
+
+
+
+Industry
+
+
+
+Fitness
+
+
+
+Category
+
+
+
+Premium Gym Website
+
+
+
+Features
+
+
+
+Luxury Hero
+
+
+
+Membership Plans
+
+
+
+Trainer Profiles
+
+
+
+BMI Calculator
+
+
+
+Contact Form
+
+
+
+WhatsApp
+
+
+
+SEO
+
+
+
+Responsive
+
+
+
+Performance Optimized
+
+
+
+Animations
+
+
+
+Glassmorphism
+
+
+
+Parallax
+
+
+
+3D Hover
+
+
+
+GSAP
+
+
+
+Buttons
+
+
+
+Live Preview
+
+
+
+https://ideavo-project-cmr5w7b0c0fn7qo0fhys.vercel.app/
+
+
+
+Case Study
+
+
+
+Show
+
+
+
+Problem
+
+
+
+Solution
+
+
+
+Results
+
+
+
+
+
+---
+
+
+
+Featured Project 2
+
+
+
+Naaz Holidays
+
+
+
+Industry
+
+
+
+Travel Agency
+
+
+
+Category
+
+
+
+Luxury Tour Website
+
+
+
+Features
+
+
+
+Holiday Packages
+
+
+
+Destination Gallery
+
+
+
+Booking Form
+
+
+
+Inquiry Form
+
+
+
+WhatsApp
+
+
+
+Modern Animations
+
+
+
+Live Preview
+
+
+
+https://naaz-holiday.lovable.app
+
+
+
+
+
+---
+
+
+
+Featured Project 3
+
+
+
+Dr. Kunal Dental
+
+
+
+Industry
+
+
+
+Healthcare
+
+
+
+Category
+
+
+
+Dental Website
+
+
+
+Features
+
+
+
+Doctor Profile
+
+
+
+Appointment Booking
+
+
+
+Treatments
+
+
+
+Patient Reviews
+
+
+
+Google Maps
+
+
+
+Contact
+
+
+
+Live Preview
+
+
+
+https://kunal-demo.netlify.app
+
+
+
+
+
+---
+
+
+
+Featured Project 4
+
+
+
+Pink Blush Beauty Parlour
+
+
+
+Industry
+
+
+
+Beauty
+
+
+
+Category
+
+
+
+Salon Website
+
+
+
+Features
+
+
+
+Services
+
+
+
+Gallery
+
+
+
+Booking
+
+
+
+Offers
+
+
+
+WhatsApp
+
+
+
+Testimonials
+
+
+
+Live Preview
+
+
+
+https://pinkblush-demo.netlify.app
+
+
+
+
+
+---
+
+
+
+Featured Project 5
+
+
+
+A One Balloon Decoration
+
+
+
+Industry
+
+
+
+Event Decoration
+
+
+
+Category
+
+
+
+Business Website
+
+
+
+Features
+
+
+
+Gallery
+
+
+
+Packages
+
+
+
+Inquiry
+
+
+
+WhatsApp
+
+
+
+Modern Design
+
+
+
+Live Preview
+
+
+
+https://aoneballoon-demo.netlify.app
+
+
+
+
+
+---
+
+
+
+Featured Project 6
+
+
+
+Ambey Dental
+
+
+
+Industry
+
+
+
+Healthcare
+
+
+
+Category
+
+
+
+Dental Website
+
+
+
+Features
+
+
+
+Appointment Booking
+
+
+
+Treatments
+
+
+
+Gallery
+
+
+
+Location
+
+
+
+WhatsApp
+
+
+
+Contact
+
+
+
+Live Preview
+
+
+
+https://ambeydantal.netlify.app
+
+
+
+
+
+---
+
+
+
+Premium Portfolio Animations
+
+
+
+Every project should have
+
+
+
+Image Reveal
+
+
+
+Hover Tilt
+
+
+
+Cursor Glow
+
+
+
+Video Preview
+
+
+
+Floating Cards
+
+
+
+Smooth Scroll
+
+
+
+Animated Border
+
+
+
+Live Device Mockups
+
+
+
+MacBook Preview
+
+
+
+iPhone Preview
+
+
+
+iPad Preview
+
+
+
+
+
+---
+
+
+
+Portfolio CTA
+
+
+
+After every project show
+
+
+
+Like this Website?
+
+
+
+Buttons
+
+
+
+Request Similar Website
+
+
+
+Get Free Consultation
+
+
+
+Call Now
+
+
+
+WhatsApp
+
+
+
+
+
+---
+
+
+
+Pricing Section
+
+
+
+Luxury pricing cards.
+
+
+
+Center card should be highlighted.
+
+
+
+
+
+---
+
+
+
+Basic
+
+
+
+₹7,999
+
+
+
+Includes
+
+
+
+5 Pages
+
+
+
+Responsive
+
+
+
+WhatsApp
+
+
+
+Contact Form
+
+
+
+Basic SEO
+
+
+
+Speed Optimization
+
+
+
+1 Month Support
+
+
+
+CTA
+
+
+
+Start Project
+
+
+
+
+
+---
+
+
+
+Standard ⭐ Most Popular
+
+
+
+₹14,999
+
+
+
+Includes
+
+
+
+10 Pages
+
+
+
+Premium UI
+
+
+
+Animations
+
+
+
+Advanced SEO
+
+
+
+Google Business
+
+
+
+Blog
+
+
+
+Premium Contact Form
+
+
+
+2 Months Support
+
+
+
+CTA
+
+
+
+Get Started
+
+
+
+
+
+---
+
+
+
+Premium
+
+
+
+₹24,999
+
+
+
+Includes
+
+
+
+Luxury 3D Website
+
+
+
+Booking System
+
+
+
+Payment Gateway
+
+
+
+AI Chatbot
+
+
+
+Premium Animations
+
+
+
+Advanced SEO
+
+
+
+6 Months Support
+
+
+
+CTA
+
+
+
+Book Premium
+
+
+
+
+
+---
+
+
+
+Enterprise
+
+
+
+Custom Pricing
+
+
+
+Includes
+
+
+
+Unlimited Pages
+
+
+
+CRM
+
+
+
+Automation
+
+
+
+AI Integration
+
+
+
+API
+
+
+
+Custom Dashboard
+
+
+
+Dedicated Manager
+
+
+
+Unlimited Support
+
+
+
+CTA
+
+
+
+Contact Sales
+
+
+
+
+
+---
+
+
+
+Monthly Marketing Plans
+
+
+
+
+
+---
+
+
+
+Starter
+
+
+
+₹9,999/month
+
+
+
+Includes
+
+
+
+12 Posts
+
+
+
+4 Reels
+
+
+
+Basic SEO
+
+
+
+WhatsApp Marketing
+
+
+
+Monthly Report
+
+
+
+
+
+---
+
+
+
+Growth
+
+
+
+₹19,999/month
+
+
+
+Includes
+
+
+
+20 Posts
+
+
+
+8 Reels
+
+
+
+Google Ads
+
+
+
+Meta Ads
+
+
+
+SEO
+
+
+
+Google Business
+
+
+
+Monthly Analytics
+
+
+
+
+
+---
+
+
+
+Premium
+
+
+
+₹39,999/month
+
+
+
+Includes
+
+
+
+30 Posts
+
+
+
+20 Reels
+
+
+
+Complete Marketing
+
+
+
+Lead Generation
+
+
+
+Influencer Marketing
+
+
+
+Email Marketing
+
+
+
+WhatsApp Automation
+
+
+
+Dedicated Manager
+
+
+
+
+
+---
+
+
+
+Team Section
+
+
+
+Luxury glass cards.
+
+
+
+Hover animation.
+
+
+
+Display
+
+
+
+Founder & CEO
+
+
+
+Sales Executive
+
+
+
+Digital Marketing Manager
+
+
+
+Web Developer
+
+
+
+Creative Designer & Video Editor
+
+
+
+Every profile includes
+
+
+
+Photo
+
+
+
+Role
+
+
+
+Skills
+
+
+
+Experience
+
+
+
+Social Links
+
+
+
+
+
+---
+
+
+
+Our Process
+
+
+
+Animated Timeline
+
+
+
+Discovery
+
+
+
+↓
+
+
+
+Research
+
+
+
+↓
+
+
+
+Strategy
+
+
+
+↓
+
+
+
+Wireframe
+
+
+
+↓
+
+
+
+UI Design
+
+
+
+↓
+
+
+
+Development
+
+
+
+↓
+
+
+
+Testing
+
+
+
+↓
+
+
+
+Launch
+
+
+
+↓
+
+
+
+Growth
+
+
+
+Each stage expands with animation.
+
+
+
+
+
+---
+
+
+
+Client Testimonials
+
+
+
+Premium slider.
+
+
+
+Glass cards.
+
+
+
+Video Reviews.
+
+
+
+Google Reviews.
+
+
+
+Company Logos.
+
+
+
+Client Images.
+
+
+
+Show ratings.
+
+
+
+⭐⭐⭐⭐⭐
+
+
+
+Include animated review counters.
+
+
+
+
+
+---
+
+
+
+Success Metrics
+
+
+
+Display
+
+
+
+95%
+
+
+
+Client Retention
+
+
+
+98%
+
+
+
+On Time Delivery
+
+
+
+250+
+
+
+
+Happy Clients
+
+
+
+500+
+
+
+
+Projects
+
+
+
+
+
+---
+
+
+
+FAQ
+
+
+
+Accordion with animation.
+
+
+
+Questions
+
+
+
+How long does a website take?
+
+
+
+Do you provide hosting?
+
+
+
+Do you redesign websites?
+
+
+
+Do you offer SEO?
+
+
+
+Do you offer maintenance?
+
+
+
+Can I pay in installments?
+
+
+
+How does onboarding work?
+
+
+
+
+
+---
+
+
+
+CTA Banner
+
+
+
+Large luxury CTA.
+
+
+
+Headline
+
+
+
+Ready to Build Something Extraordinary?
+
+
+
+Buttons
+
+
+
+Book Consultation
+
+
+
+Start Project
+
+
+
+Call Now
+
+
+
+WhatsApp
+
+
+
+Enterprise Client Dashboard
+
+
+
+Create a secure enterprise client portal with modern UI inspired by Stripe Dashboard, Linear, Notion and Vercel.
+
+
+
+After login, clients should see their complete project status.
+
+
+
+Dashboard Overview
+
+
+
+Welcome message
+
+
+
+Client profile
+
+
+
+Project progress
+
+
+
+Recent activity
+
+
+
+Notifications
+
+
+
+Upcoming meetings
+
+
+
+Outstanding invoices
+
+
+
+Team members assigned
+
+
+
+
+
+Animated cards with glassmorphism.
+
+
+
+
+
+---
+
+
+
+Project Tracker
+
+
+
+Create a real-time project tracker.
+
+
+
+Stages
+
+
+
+Inquiry Received
+
+
+
+Discovery Call
+
+
+
+Planning
+
+
+
+UI/UX Design
+
+
+
+Development
+
+
+
+Content Upload
+
+
+
+Testing
+
+
+
+Client Review
+
+
+
+Revisions
+
+
+
+Launch
+
+
+
+Maintenance
+
+
+
+
+
+Show progress bar with glowing animations.
+
+
+
+Display estimated completion date.
+
+
+
+
+
+---
+
+
+
+Client Files
+
+
+
+Clients can
+
+
+
+Upload
+
+
+
+Logo
+
+
+
+Images
+
+
+
+Videos
+
+
+
+Brand Guidelines
+
+
+
+Documents
+
+
+
+
+
+Download
+
+
+
+Final Website Files
+
+
+
+Brand Assets
+
+
+
+Marketing Reports
+
+
+
+SEO Reports
+
+
+
+Invoice PDFs
+
+
+
+
+
+Support drag-and-drop uploads.
+
+
+
+
+
+---
+
+
+
+Proposal Generator
+
+
+
+Allow visitors to generate professional proposals instantly.
+
+
+
+Fields
+
+
+
+Name
+
+
+
+Business Name
+
+
+
+Industry
+
+
+
+Services Required
+
+
+
+Budget
+
+
+
+Timeline
+
+
+
+Notes
+
+
+
+
+
+Generate a beautiful branded proposal.
+
+
+
+Include
+
+
+
+Agency Branding
+
+
+
+Scope
+
+
+
+Timeline
+
+
+
+Pricing
+
+
+
+Deliverables
+
+
+
+Terms
+
+
+
+
+
+Download as PDF.
+
+
+
+
+
+---
+
+
+
+Invoice Generator
+
+
+
+Create enterprise invoice system.
+
+
+
+Features
+
+
+
+Automatic Invoice Number
+
+
+
+GST Ready
+
+
+
+Client Details
+
+
+
+Project Details
+
+
+
+Advance Payment
+
+
+
+Remaining Balance
+
+
+
+Due Date
+
+
+
+Download PDF
+
+
+
+Print Invoice
+
+
+
+
+
+Payment Status
+
+
+
+Pending
+
+
+
+Partial
+
+
+
+Paid
+
+
+
+
+
+
+
+---
+
+
+
+Payment System
+
+
+
+Support
+
+
+
+UPI
+
+
+
+Razorpay
+
+
+
+Stripe
+
+
+
+Credit Card
+
+
+
+Debit Card
+
+
+
+Net Banking
+
+
+
+
+
+Buttons
+
+
+
+Pay Advance
+
+
+
+Pay Remaining
+
+
+
+Download Receipt
+
+
+
+
+
+---
+
+
+
+CRM
+
+
+
+Build complete CRM.
+
+
+
+Features
+
+
+
+Lead Pipeline
+
+
+
+New Lead
+
+
+
+Contacted
+
+
+
+Meeting Scheduled
+
+
+
+Proposal Sent
+
+
+
+Negotiation
+
+
+
+Won
+
+
+
+Lost
+
+
+
+Store
+
+
+
+Client Notes
+
+
+
+Meeting History
+
+
+
+Call History
+
+
+
+Emails
+
+
+
+WhatsApp History
+
+
+
+
+
+---
+
+
+
+Lead Dashboard
+
+
+
+Display
+
+
+
+Today's Leads
+
+
+
+Monthly Leads
+
+
+
+Closed Deals
+
+
+
+Revenue
+
+
+
+Conversion Rate
+
+
+
+Lead Sources
+
+
+
+Charts should animate while scrolling.
+
+
+
+
+
+---
+
+
+
+Appointment Booking
+
+
+
+Clients can schedule meetings.
+
+
+
+Meeting Types
+
+
+
+Zoom
+
+
+
+Google Meet
+
+
+
+Office Visit
+
+
+
+Phone Call
+
+
+
+
+
+Calendar Integration.
+
+
+
+Email Confirmation.
+
+
+
+WhatsApp Reminder.
+
+
+
+
+
+---
+
+
+
+Careers Portal
+
+
+
+Create premium hiring page.
+
+
+
+Open Positions
+
+
+
+Sales Executive
+
+
+
+Graphic Designer
+
+
+
+Web Developer
+
+
+
+SEO Specialist
+
+
+
+Video Editor
+
+
+
+Social Media Manager
+
+
+
+AI Automation Expert
+
+
+
+
+
+Application Form
+
+
+
+Name
+
+
+
+Phone
+
+
+
+Email
+
+
+
+Experience
+
+
+
+Resume Upload
+
+
+
+Portfolio Upload
+
+
+
+LinkedIn
+
+
+
+Expected Salary
+
+
+
+Cover Letter
+
+
+
+Success animation after submission.
+
+
+
+
+
+---
+
+
+
+Blog System
+
+
+
+Enterprise CMS.
+
+
+
+Categories
+
+
+
+Website Design
+
+
+
+SEO
+
+
+
+Marketing
+
+
+
+Branding
+
+
+
+AI
+
+
+
+Business Growth
+
+
+
+Google Ads
+
+
+
+Social Media
+
+
+
+
+
+Features
+
+
+
+Search
+
+
+
+Related Articles
+
+
+
+Share Buttons
+
+
+
+Reading Time
+
+
+
+Author Section
+
+
+
+Comments
+
+
+
+Newsletter
+
+
+
+
+
+---
+
+
+
+Newsletter
+
+
+
+Collect emails.
+
+
+
+Display
+
+
+
+Join 10,000+ Business Owners
+
+
+
+Button
+
+
+
+Subscribe
+
+
+
+Success animation.
+
+
+
+
+
+---
+
+
+
+AI Cost Calculator
+
+
+
+Interactive calculator.
+
+
+
+Questions
+
+
+
+Business Type
+
+
+
+Website Type
+
+
+
+Number of Pages
+
+
+
+Need SEO?
+
+
+
+Need Logo?
+
+
+
+Need Ads?
+
+
+
+Need Hosting?
+
+
+
+Need AI Chatbot?
+
+
+
+Need CRM?
+
+
+
+Budget?
+
+
+
+Generate
+
+
+
+Estimated Cost
+
+
+
+Timeline
+
+
+
+Recommended Package
+
+
+
+CTA
+
+
+
+Book Consultation
+
+
+
+
+
+---
+
+
+
+AI Website Recommendation Tool
+
+
+
+Ask
+
+
+
+What business do you have?
+
+
+
+What are your goals?
+
+
+
+Do you sell online?
+
+
+
+Need booking?
+
+
+
+Need payment?
+
+
+
+Need SEO?
+
+
+
+Need marketing?
+
+
+
+Generate
+
+
+
+Recommended website structure.
+
+
+
+Recommended package.
+
+
+
+Recommended marketing plan.
+
+
+
+
+
+---
+
+
+
+AI Marketing Planner
+
+
+
+Client enters
+
+
+
+Business
+
+
+
+Budget
+
+
+
+Location
+
+
+
+Goal
+
+
+
+Target Audience
+
+
+
+Generate
+
+
+
+Marketing Strategy
+
+
+
+SEO Plan
+
+
+
+Ads Strategy
+
+
+
+Social Strategy
+
+
+
+Influencer Strategy
+
+
+
+Estimated Leads
+
+
+
+
+
+---
+
+
+
+AI Chat Assistant
+
+
+
+Floating AI assistant.
+
+
+
+Can answer
+
+
+
+Pricing
+
+
+
+Services
+
+
+
+Packages
+
+
+
+Timeline
+
+
+
+Portfolio
+
+
+
+Appointments
+
+
+
+Business Advice
+
+
+
+Should be available on every page.
+
+
+
+
+
+---
+
+
+
+Client Onboarding Form
+
+
+
+After clicking
+
+
+
+Start Your Project
+
+
+
+Open premium multi-step form.
+
+
+
+Collect
+
+
+
+Name
+
+
+
+Business
+
+
+
+Phone
+
+
+
+WhatsApp
+
+
+
+Email
+
+
+
+Address
+
+
+
+Business Type
+
+
+
+Website
+
+
+
+Instagram
+
+
+
+Facebook
+
+
+
+Services Needed
+
+
+
+Goals
+
+
+
+Competitors
+
+
+
+Brand Colors
+
+
+
+Logo Upload
+
+
+
+Images Upload
+
+
+
+Content Upload
+
+
+
+Project Deadline
+
+
+
+Budget
+
+
+
+Notes
+
+
+
+Agreement Checkbox
+
+
+
+After submission
+
+
+
+Generate project summary.
+
+
+
+Send all details to email.
+
+
+
+Pre-fill WhatsApp message to
+
+
+
++91 7060054709
+
+
+
+
+
+---
+
+
+
+Brand Campaign Launch Form
+
+
+
+Premium marketing campaign planner.
+
+
+
+Collect
+
+
+
+Brand Name
+
+
+
+Website
+
+
+
+Industry
+
+
+
+Contact Person
+
+
+
+Phone
+
+
+
+Email
+
+
+
+City
+
+
+
+Country
+
+
+
+Audience
+
+
+
+Age
+
+
+
+Gender
+
+
+
+Budget
+
+
+
+Campaign Duration
+
+
+
+Goals
+
+
+
+Awareness
+
+
+
+Leads
+
+
+
+Sales
+
+
+
+Traffic
+
+
+
+Platforms
+
+
+
+Google
+
+
+
+Instagram
+
+
+
+Facebook
+
+
+
+LinkedIn
+
+
+
+YouTube
+
+
+
+SEO
+
+
+
+Influencer
+
+
+
+Email
+
+
+
+WhatsApp
+
+
+
+Upload
+
+
+
+Logo
+
+
+
+Brand Kit
+
+
+
+Creatives
+
+
+
+Generate campaign summary.
+
+
+
+Redirect to WhatsApp.
+
+
+
+
+
+---
+
+
+
+WhatsApp Automation
+
+
+
+Every major CTA should support WhatsApp.
+
+
+
+Examples
+
+
+
+Book Consultation
+
+
+
+Request Quote
+
+
+
+Launch Campaign
+
+
+
+Request Similar Website
+
+
+
+Start Project
+
+
+
+Each button opens WhatsApp with a pre-filled message addressed to:
+
+
+
++91 7060054709
+
+
+
+
+
+---
+
+
+
+Premium Contact Section
+
+
+
+Display prominently:
+
+
+
+📞 Call: +91 7060054709
+
+
+
+💬 WhatsApp: +91 7060054709
+
+
+
+📧 Email: scalexcreator@gmail.com
+
+
+
+📍 Location: Agra, Uttar Pradesh 282001, India
+
+
+
+📷 Instagram: @scalexcreator.in
+
+
+
+
+
+Include:
+
+
+
+Interactive Google Maps embed
+
+
+
+Sticky Call button
+
+
+
+Floating WhatsApp button
+
+
+
+Luxury contact form with validation
+
+
+
+Business hours (Mon–Sat: 10 AM–7 PM, Sun: By Appointment)
+
+
+
+Enterprise Admin Panel
+
+
+
+Create a powerful admin dashboard inspired by Vercel, Stripe, Notion, Framer, and Linear.
+
+
+
+Dashboard Overview
+
+
+
+Show live statistics.
+
+
+
+Total Clients
+
+
+
+Active Projects
+
+
+
+Completed Projects
+
+
+
+Monthly Revenue
+
+
+
+Pending Payments
+
+
+
+Team Performance
+
+
+
+Website Visitors
+
+
+
+Marketing Campaigns
+
+
+
+Open Support Tickets
+
+
+
+
+
+Display premium animated charts.
+
+
+
+
+
+---
+
+
+
+Client Management
+
+
+
+Admin can
+
+
+
+Add Client
+
+
+
+Edit Client
+
+
+
+Delete Client
+
+
+
+Assign Team Member
+
+
+
+Upload Files
+
+
+
+Send Invoice
+
+
+
+Send Proposal
+
+
+
+Update Progress
+
+
+
+Schedule Meeting
+
+
+
+Send WhatsApp Message
+
+
+
+Send Email
+
+
+
+
+
+
+
+---
+
+
+
+Project Management
+
+
+
+Every project should include
+
+
+
+Client Name
+
+
+
+Project Name
+
+
+
+Project Type
+
+
+
+Assigned Team
+
+
+
+Deadline
+
+
+
+Current Status
+
+
+
+Priority
+
+
+
+Estimated Cost
+
+
+
+Payment Status
+
+
+
+Revisions
+
+
+
+Notes
+
+
+
+
+
+Progress stages
+
+
+
+Planning
+
+
+
+Design
+
+
+
+Development
+
+
+
+Testing
+
+
+
+Revision
+
+
+
+Live
+
+
+
+
+
+
+
+---
+
+
+
+Team Management
+
+
+
+Manage
+
+
+
+Founder
+
+
+
+Sales
+
+
+
+Marketing
+
+
+
+Developers
+
+
+
+Designers
+
+
+
+Editors
+
+
+
+SEO Team
+
+
+
+Influencer Team
+
+
+
+Every employee profile includes
+
+
+
+Name
+
+
+
+Role
+
+
+
+Department
+
+
+
+Tasks
+
+
+
+Attendance
+
+
+
+Salary
+
+
+
+Monthly Performance
+
+
+
+Completed Projects
+
+
+
+
+
+---
+
+
+
+Sales Dashboard
+
+
+
+Display
+
+
+
+Today's Calls
+
+
+
+Today's Meetings
+
+
+
+Today's Leads
+
+
+
+Deals Closed
+
+
+
+Monthly Revenue
+
+
+
+Target Progress
+
+
+
+Conversion Rate
+
+
+
+Sales Leaderboard
+
+
+
+
+
+---
+
+
+
+Analytics Dashboard
+
+
+
+Premium interactive analytics.
+
+
+
+Include
+
+
+
+Revenue Chart
+
+
+
+Lead Sources
+
+
+
+Traffic Sources
+
+
+
+Top Services
+
+
+
+Conversion Rate
+
+
+
+Monthly Growth
+
+
+
+Returning Clients
+
+
+
+Campaign ROI
+
+
+
+Animated graphs.
+
+
+
+
+
+---
+
+
+
+Invoice Management
+
+
+
+Admin can
+
+
+
+Generate Invoice
+
+
+
+Send Invoice
+
+
+
+Mark Paid
+
+
+
+Download PDF
+
+
+
+Send Reminder
+
+
+
+Track Payment
+
+
+
+GST Support
+
+
+
+
+
+---
+
+
+
+Proposal Management
+
+
+
+Generate beautiful branded proposals.
+
+
+
+Include
+
+
+
+Client Logo
+
+
+
+Agency Branding
+
+
+
+Scope of Work
+
+
+
+Timeline
+
+
+
+Pricing
+
+
+
+Terms
+
+
+
+Signature Section
+
+
+
+Download PDF.
+
+
+
+
+
+---
+
+
+
+Support System
+
+
+
+Client Support Tickets.
+
+
+
+Status
+
+
+
+Open
+
+
+
+In Progress
+
+
+
+Resolved
+
+
+
+Closed
+
+
+
+Live Chat Integration.
+
+
+
+
+
+---
+
+
+
+Notification Center
+
+
+
+Show
+
+
+
+New Leads
+
+
+
+Payments
+
+
+
+Meetings
+
+
+
+Support Tickets
+
+
+
+Project Updates
+
+
+
+Email Alerts
+
+
+
+WhatsApp Alerts
+
+
+
+
+
+---
+
+
+
+Security
+
+
+
+Implement
+
+
+
+Role-Based Access
+
+
+
+Secure Login
+
+
+
+Two-Factor Authentication
+
+
+
+Encrypted Passwords
+
+
+
+JWT Authentication
+
+
+
+Rate Limiting
+
+
+
+Spam Protection
+
+
+
+Google reCAPTCHA
+
+
+
+
+
+---
+
+
+
+Performance
+
+
+
+Website must score
+
+
+
+95+ Lighthouse
+
+
+
+100 Accessibility
+
+
+
+95+ SEO
+
+
+
+95+ Performance
+
+
+
+95+ Best Practices
+
+
+
+
+
+---
+
+
+
+SEO
+
+
+
+Every page must include
+
+
+
+Optimized Titles
+
+
+
+Meta Descriptions
+
+
+
+Open Graph
+
+
+
+Twitter Cards
+
+
+
+Schema Markup
+
+
+
+Breadcrumbs
+
+
+
+Sitemap
+
+
+
+Robots.txt
+
+
+
+Canonical URLs
+
+
+
+Image Optimization
+
+
+
+Lazy Loading
+
+
+
+
+
+---
+
+
+
+Accessibility
+
+
+
+Keyboard Navigation
+
+
+
+Screen Reader Friendly
+
+
+
+High Contrast
+
+
+
+Focus States
+
+
+
+Alt Text
+
+
+
+Semantic HTML
+
+
+
+
+
+---
+
+
+
+Mobile Optimization
+
+
+
+Perfect on
+
+
+
+Desktop
+
+
+
+Laptop
+
+
+
+Tablet
+
+
+
+Mobile
+
+
+
+No layout shift.
+
+
+
+
+
+---
+
+
+
+Premium UI Effects
+
+
+
+Include
+
+
+
+✔ Aurora Background
+
+
+
+✔ Animated Noise
+
+
+
+✔ Floating Particles
+
+
+
+✔ Glassmorphism
+
+
+
+✔ Animated Gradients
+
+
+
+✔ 3D Floating Objects
+
+
+
+✔ Mouse Glow
+
+
+
+✔ Magnetic Buttons
+
+
+
+✔ Scroll Reveal
+
+
+
+✔ Image Reveal
+
+
+
+✔ Hover Tilt
+
+
+
+✔ Animated Borders
+
+
+
+✔ Cursor Trail
+
+
+
+✔ Cursor Spotlight
+
+
+
+✔ Ripple Effects
+
+
+
+✔ Page Transitions
+
+
+
+✔ Section Fade
+
+
+
+✔ Infinite Background Animation
+
+
+
+✔ Text Split Animation
+
+
+
+✔ Parallax Sections
+
+
+
+✔ Premium Shadows
+
+
+
+✔ Reflection Effects
+
+
+
+✔ Floating Cards
+
+
+
+✔ Neon Glows
+
+
+
+
+
+---
+
+
+
+Premium Footer
+
+
+
+Include
+
+
+
+Company Information
+
+
+
+Quick Links
+
+
+
+Services
+
+
+
+Portfolio
+
+
+
+Pricing
+
+
+
+Blog
+
+
+
+Careers
+
+
+
+Contact
+
+
+
+Privacy Policy
+
+
+
+Refund Policy
+
+
+
+Terms & Conditions
+
+
+
+Cookies Policy
+
+
+
+Newsletter Signup
+
+
+
+Social Media
+
+
+
+Instagram
+
+
+
+WhatsApp
+
+
+
+Email
+
+
+
+Call
